@@ -37,7 +37,7 @@ def verify_card_number(card_number):
 
     return total % 10 == 0
 
-meu_cartao = '4108633689447952'
+meu_cartao = '5105105105105100'
 if verify_card_number(meu_cartao):
     print("O cartão é legitimo")
 else:
